@@ -1,0 +1,10 @@
+services:
+  web:
+    build: .
+    container_name: yt-dlp-web
+    ports:
+      - "8000:8000"
+    environment:
+      FIREBASE_CREDENTIALS_FILE: /secrets/firebase-credentials.json
+    volumes:
+      - ./secrets:/secrets:ro

@@ -1,0 +1,10 @@
+# docker-compose.override.yml
+# This file is for local development only and is gitignored
+# Copy your actual Firebase credentials to secrets/ and rename to firebase-credentials.json
+# Or override the environment variable to point to your actual file
+
+services:
+  web:
+    environment:
+      # Override this if your local file has a different name
+      FIREBASE_CREDENTIALS_FILE: /secrets/dance-mp3-helper-firebase-adminsdk-fbsvc-c9b1be2240.json
